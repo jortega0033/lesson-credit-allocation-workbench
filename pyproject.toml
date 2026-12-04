@@ -1,0 +1,7 @@
+[project]
+name = "lesson-credit-allocation-workbench"
+description = "Independent music and tutoring school lesson credit planning"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
